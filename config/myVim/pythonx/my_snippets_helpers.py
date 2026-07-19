@@ -14,7 +14,7 @@ def rnd():
  return str(uuid.uuid4())
 
 def path_to_namespace(path):
- return os.path.dirname(path).replace('src\\', '').replace('\\', '.')
+ return os.path.dirname(path).replace('src\\', '').replace('\\', '.').replace('-', '.')
 
 def basename_to_classname(basename):
  return basename.replace('Archetypes', 'Archetype').replace('TestDoubles', 'TestDouble')
